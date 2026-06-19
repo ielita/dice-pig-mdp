@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx
+~$*.doc
+
+# Local Codex/agent workspace metadata
+.agents/
+.codex/
+
+# Local planning notes
+doc/outline.md
+
+# Build artifacts
+*.dll
+*.so
+*.pyd
+*.o
+
+# Logs
+*.log

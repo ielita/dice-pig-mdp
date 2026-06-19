@@ -1,0 +1,7 @@
+policy_a,policy_b,avg_turns,std_turns
+hold-at-20,optimal-vi,19.5448,6.0595762893523055
+hold-at-20,q-learning,24.4168,8.361463338849049
+hold-at-20,score-aware-greedy,20.2029,5.815231145993093
+optimal-vi,q-learning,24.6513,8.896348847267694
+score-aware-greedy,optimal-vi,19.7461,6.03493801440278
+score-aware-greedy,q-learning,25.1736,7.826850515941894

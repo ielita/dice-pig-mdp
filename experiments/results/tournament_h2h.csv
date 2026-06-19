@@ -1,0 +1,5 @@
+policy_a,hold-at-20,optimal-vi,q-learning,score-aware-greedy
+hold-at-20,,0.4594,0.9394,0.5075
+optimal-vi,0.5406,,0.9549,0.5509
+q-learning,0.0606,0.0451,,0.0616
+score-aware-greedy,0.4925,0.4491,0.9384,
